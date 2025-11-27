@@ -1,0 +1,143 @@
+/*Main Body */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+/*Heading Section */
+h1, h2, h3 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+section {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+header {
+    background: #0a75ad;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+/* about section */
+.about p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #e8f4fa;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 4px solid #0a75ad;
+    border-radius: 4px;
+}
+
+.projects {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.projects h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.project-card img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: #444;
+}
+
+.contacts ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.1rem;
+}
+
+.contacts li {
+    margin: 10px 0;
+}
+
+.contacts a {
+    color: #0a75ad;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contacts a:hover {
+    text-decoration: underline;
+}
+
+/*Responsive Section*/
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .projects img {
+        max-width: 100%;
+    }
+}
+
